@@ -16,4 +16,4 @@ Looking for a **Full-stack Developer Internship**. Portfolio: **[phongxuan123.gi
 
 #### Contact
 
-🌐 [Portfolio](https://phongxuan123.github.io) · 📧 nguyenxuankhanhphong962018.tcv@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/nguy%E1%BB%85n-phong-956340457/) · 📍 Da Nang, Vietnam
+🌐 [Portfolio](https://phongxuan123.github.io) · 📧 nguyenxuankhanhphong962018.tcv@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/phongxuan/) · 📍 Da Nang, Vietnam
